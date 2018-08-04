@@ -29,3 +29,5 @@ hadoop com.amadeus.hadoop.ex3.Write Internation...csv hadoop-trai_adbi/exercice3
 
 WriteContentToFile
 
+have cwiki
+
