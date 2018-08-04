@@ -31,3 +31,11 @@ WriteContentToFile
 
 have cwiki
 
+projet 
+1 wget lien mysql 
+
+sqoop
+
+ format
+
+
